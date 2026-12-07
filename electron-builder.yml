@@ -1,0 +1,13 @@
+appId: com.resumecraft.desktop
+productName: ResumeCraft
+directories:
+  output: release
+files:
+  - "dist/**/*"
+  - "electron/**/*"
+  - "package.json"
+win:
+  target:
+    - zip
+  signAndEditExecutable: false
+  artifactName: "ResumeCraft-win-x64.${ext}"
